@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T17:46:43Z",
+ "generated_at": "2026-12-02T18:07:34Z",
  "as_of": "2026-12-02",
  "complete": true,
  "prices": {
@@ -8,8 +8,8 @@
    "open": 737.95,
    "high": 741.32,
    "low": 736.7525,
-   "close": 740.26,
-   "volume": 14184022,
+   "close": 740.49,
+   "volume": 14911424,
    "source": "yahoo"
   },
   "VOO": {
@@ -17,8 +17,8 @@
    "open": 678.33,
    "high": 681.44,
    "low": 677.29,
-   "close": 680.45,
-   "volume": 4331116,
+   "close": 680.65,
+   "volume": 4501473,
    "source": "yahoo"
   },
   "SPYM": {
@@ -26,8 +26,8 @@
    "open": 86.85,
    "high": 87.2524,
    "low": 86.7243,
-   "close": 87.1237,
-   "volume": 3909932,
+   "close": 87.16,
+   "volume": 4084463,
    "source": "yahoo"
   },
   "SSO": {
@@ -35,8 +35,8 @@
    "open": 63.72,
    "high": 64.28,
    "low": 63.505,
-   "close": 64.1099,
-   "volume": 1043266,
+   "close": 64.1706,
+   "volume": 1106511,
    "source": "yahoo"
   },
   "UPRO": {
@@ -44,8 +44,8 @@
    "open": 127.21,
    "high": 128.88,
    "low": 126.59,
-   "close": 128.34,
-   "volume": 1072351,
+   "close": 128.45,
+   "volume": 1120217,
    "source": "yahoo"
   },
   "SPXL": {
@@ -53,8 +53,8 @@
    "open": 243.49,
    "high": 246.65,
    "low": 242.2103,
-   "close": 245.5814,
-   "volume": 891871,
+   "close": 245.83,
+   "volume": 941323,
    "source": "yahoo"
   },
   "QQQ": {
@@ -62,8 +62,8 @@
    "open": 665.442,
    "high": 669.61,
    "low": 662.01,
-   "close": 668.06,
-   "volume": 19645812,
+   "close": 668.22,
+   "volume": 20799562,
    "source": "yahoo"
   },
   "QQQM": {
@@ -71,8 +71,8 @@
    "open": 273.99,
    "high": 275.69,
    "low": 272.61,
-   "close": 275.087,
-   "volume": 1921517,
+   "close": 275.17,
+   "volume": 2031412,
    "source": "yahoo"
   },
   "QLD": {
@@ -80,8 +80,8 @@
    "open": 74.95,
    "high": 75.87,
    "low": 74.1697,
-   "close": 75.53,
-   "volume": 3382336,
+   "close": 75.55,
+   "volume": 3481379,
    "source": "yahoo"
   },
   "TQQQ": {
@@ -89,8 +89,8 @@
    "open": 52.09,
    "high": 53.07,
    "low": 51.26,
-   "close": 52.695,
-   "volume": 57631226,
+   "close": 52.75,
+   "volume": 59668820,
    "source": "yahoo"
   },
   "KORU": {
@@ -98,8 +98,8 @@
    "open": 7.67,
    "high": 8.12,
    "low": 7.63,
-   "close": 7.8828,
-   "volume": 23611591,
+   "close": 7.8885,
+   "volume": 24503259,
    "source": "yahoo"
   },
   "SOXL": {
@@ -107,8 +107,8 @@
    "open": 42.64,
    "high": 44.55,
    "low": 40.3,
-   "close": 43.39,
-   "volume": 179962083,
+   "close": 43.505,
+   "volume": 186866959,
    "source": "yahoo"
   },
   "ANT": {
@@ -116,13 +116,13 @@
    "open": 106.9,
    "high": 114.77,
    "low": 106.3106,
-   "close": 109.26,
-   "volume": 87473546,
+   "close": 109.09,
+   "volume": 91104359,
    "source": "yahoo"
   }
  },
  "usdkrw": {
-  "rate": 1326.06,
+  "rate": 1325.43,
   "date": "2026-12-02",
   "source": "yahoo"
  },

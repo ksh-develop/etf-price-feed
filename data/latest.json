@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03T22:03:49Z",
+ "generated_at": "2026-12-04T01:38:25Z",
  "as_of": "2026-12-03",
  "complete": true,
  "prices": {
@@ -9,7 +9,7 @@
    "high": 740.735,
    "low": 732.98,
    "close": 739.18,
-   "volume": 35735299,
+   "volume": "35735299",
    "source": "yahoo"
   },
   "VOO": {
@@ -18,7 +18,7 @@
    "high": 680.9,
    "low": 673.86,
    "close": 679.48,
-   "volume": 6032784,
+   "volume": "6032784",
    "source": "yahoo"
   },
   "SPYM": {
@@ -27,7 +27,7 @@
    "high": 87.19,
    "low": 86.28,
    "close": 87.0,
-   "volume": 10470347,
+   "volume": "10470347",
    "source": "yahoo"
   },
   "SSO": {
@@ -36,7 +36,7 @@
    "high": 64.1702,
    "low": 62.85,
    "close": 63.88,
-   "volume": 2691044,
+   "volume": "2691044",
    "source": "yahoo"
   },
   "UPRO": {
@@ -45,7 +45,7 @@
    "high": 128.5,
    "low": 124.5727,
    "close": 127.7,
-   "volume": 1846894,
+   "volume": "1846894",
    "source": "yahoo"
   },
   "SPXL": {
@@ -54,7 +54,7 @@
    "high": 246.07,
    "low": 238.4258,
    "close": 244.5,
-   "volume": 1913264,
+   "volume": "1913264",
    "source": "yahoo"
   },
   "QQQ": {
@@ -63,7 +63,7 @@
    "high": 675.47,
    "low": 663.42,
    "close": 672.16,
-   "volume": 38002096,
+   "volume": "38002096",
    "source": "yahoo"
   },
   "QQQM": {
@@ -72,7 +72,7 @@
    "high": 278.14,
    "low": 273.195,
    "close": 276.83,
-   "volume": 4574944,
+   "volume": "4574944",
    "source": "yahoo"
   },
   "QLD": {
@@ -81,7 +81,7 @@
    "high": 77.19,
    "low": 74.5,
    "close": 76.45,
-   "volume": 5439894,
+   "volume": "5439894",
    "source": "yahoo"
   },
   "TQQQ": {
@@ -90,7 +90,7 @@
    "high": 54.43,
    "low": 51.57,
    "close": 53.67,
-   "volume": 80882428,
+   "volume": "80882428",
    "source": "yahoo"
   },
   "KORU": {
@@ -99,7 +99,7 @@
    "high": 8.955,
    "low": 8.25,
    "close": 8.84,
-   "volume": 49526381,
+   "volume": "49526381",
    "source": "yahoo"
   },
   "SOXL": {
@@ -108,7 +108,7 @@
    "high": 48.67,
    "low": 42.69,
    "close": 47.62,
-   "volume": 251779624,
+   "volume": "251779624",
    "source": "yahoo"
   },
   "ANT": {
@@ -117,13 +117,13 @@
    "high": 123.18,
    "low": 115.5,
    "close": 121.04,
-   "volume": 177087870,
+   "volume": "177087870",
    "source": "yahoo"
   }
  },
  "usdkrw": {
-  "rate": 1318.78,
-  "date": "2026-12-03",
+  "rate": 1314.89,
+  "date": "2026-12-04",
   "source": "yahoo"
  },
  "errors": []

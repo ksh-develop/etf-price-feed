@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T03:07:47Z",
+ "generated_at": "2026-12-05T03:46:57Z",
  "as_of": "2026-12-04",
  "complete": true,
  "prices": {
@@ -122,8 +122,8 @@
   }
  },
  "usdkrw": {
-  "rate": 1316.39,
-  "date": "2026-12-04",
+  "rate": 1322.7,
+  "date": "2026-12-05",
   "source": "yahoo"
  },
  "errors": []

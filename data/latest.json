@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:37:11Z",
+ "generated_at": "2026-12-10T09:59:21Z",
  "as_of": "2026-12-09",
  "complete": true,
  "prices": {
@@ -9,7 +9,7 @@
    "high": 727.64,
    "low": 714.55,
    "close": 724.75,
-   "volume": 46348000,
+   "volume": "46348000",
    "source": "yahoo"
   },
   "VOO": {
@@ -122,9 +122,12 @@
   }
  },
  "usdkrw": {
-  "rate": 1321.25,
+  "rate": 1321.32,
   "date": "2026-12-10",
   "source": "yahoo"
  },
- "errors": []
+ "errors": [
+  "SPY yahoo: Too Many Requests. Rate limited. Try after a while.",
+  "SPY stooq: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=spy.us&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x74d1175c1460>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+ ]
 }

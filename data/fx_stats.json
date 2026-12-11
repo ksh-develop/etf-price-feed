@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-11T11:44:22Z",
+ "generated_at": "2026-12-11T11:58:49Z",
  "as_of": "2026-12-11",
- "latest": 1323.67,
+ "latest": 1323.68,
  "method": "야후 KRW=X 일별 종가의 단순 평균 (기준일 포함, 기준일로부터 N년 전 다음 날부터)",
  "source": "data/fx_usdkrw.csv",
  "periods": [

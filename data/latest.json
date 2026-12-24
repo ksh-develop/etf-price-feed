@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-24T03:07:43Z",
- "as_of": "2026-12-22",
- "complete": false,
+ "generated_at": "2026-12-24T06:56:29Z",
+ "as_of": "2026-12-23",
+ "complete": true,
  "prices": {
   "SPY": {
    "date": "2026-12-23",
@@ -67,12 +67,12 @@
    "source": "yahoo"
   },
   "QQQM": {
-   "date": "2026-12-22",
-   "open": 276.01,
-   "high": 276.01,
-   "low": 273.14,
-   "close": 275.61,
-   "volume": 3256400,
+   "date": "2026-12-23",
+   "open": 275.07,
+   "high": 279.08,
+   "low": 274.42,
+   "close": 278.89,
+   "volume": 2219600,
    "source": "yahoo"
   },
   "QLD": {
@@ -94,12 +94,12 @@
    "source": "yahoo"
   },
   "KORU": {
-   "date": "2026-12-22",
-   "open": 6.16,
-   "high": 6.37,
-   "low": 6.09,
-   "close": 6.35,
-   "volume": 42560300,
+   "date": "2026-12-23",
+   "open": 6.36,
+   "high": 6.79,
+   "low": 6.27,
+   "close": 6.73,
+   "volume": 34937500,
    "source": "yahoo"
   },
   "SOXL": {
@@ -112,23 +112,19 @@
    "source": "yahoo"
   },
   "ANT": {
-   "date": "2026-12-22",
-   "open": 143.52,
-   "high": 146.5,
-   "low": 135.12,
-   "close": 137.85,
-   "volume": 168921200,
+   "date": "2026-12-23",
+   "open": 140.52,
+   "high": 153.07,
+   "low": 140.38,
+   "close": 152.91,
+   "volume": 152270500,
    "source": "yahoo"
   }
  },
  "usdkrw": {
-  "rate": 1334.63,
+  "rate": 1336.08,
   "date": "2026-12-24",
   "source": "yahoo"
  },
- "errors": [
-  "QQQM stooq 보충 실패: stooq: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=",
-  "KORU stooq 보충 실패: stooq: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=",
-  "ANT stooq 보충 실패: stooq: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name="
- ]
+ "errors": []
 }

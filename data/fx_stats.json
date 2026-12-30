@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-30T02:16:52Z",
+ "generated_at": "2026-12-30T02:56:52Z",
  "as_of": "2026-12-30",
- "latest": 1337.09,
+ "latest": 1335.62,
  "method": "야후 KRW=X 일별 종가의 단순 평균 (기준일 포함, 기준일로부터 N년 전 다음 날부터)",
  "source": "data/fx_usdkrw.csv",
  "periods": [
@@ -16,7 +16,7 @@
    "min_date": "2026-12-08",
    "max": 1554.48,
    "max_date": "2026-06-08",
-   "vs_avg_pct": -6.33
+   "vs_avg_pct": -6.43
   },
   {
    "years": 3,
@@ -29,7 +29,7 @@
    "min_date": "2024-01-01",
    "max": 1554.48,
    "max_date": "2026-06-08",
-   "vs_avg_pct": -4.7
+   "vs_avg_pct": -4.8
   },
   {
    "years": 5,
@@ -42,7 +42,7 @@
    "min_date": "2022-01-13",
    "max": 1554.48,
    "max_date": "2026-06-08",
-   "vs_avg_pct": -1.76
+   "vs_avg_pct": -1.87
   },
   {
    "years": 10,
@@ -55,7 +55,7 @@
    "min_date": "2018-04-04",
    "max": 1554.48,
    "max_date": "2026-06-08",
-   "vs_avg_pct": 6.78
+   "vs_avg_pct": 6.66
   }
  ],
  "monthly": [
@@ -537,7 +537,7 @@
   },
   {
    "month": "2026-12",
-   "avg": 1329.97
+   "avg": 1329.91
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T07:35:38Z",
+ "generated_at": "2027-01-01T01:54:51Z",
  "as_of": "2026-12-30",
  "complete": true,
  "prices": {
@@ -9,7 +9,7 @@
    "high": 736.98,
    "low": 726.93,
    "close": 729.61,
-   "volume": 50372100,
+   "volume": 50433300,
    "source": "yahoo"
   },
   "VOO": {
@@ -18,7 +18,7 @@
    "high": 677.59,
    "low": 668.38,
    "close": 670.86,
-   "volume": 5434000,
+   "volume": 5447300,
    "source": "yahoo"
   },
   "SPYM": {
@@ -27,7 +27,7 @@
    "high": 86.69,
    "low": 85.52,
    "close": 85.84,
-   "volume": 11242300,
+   "volume": 11253400,
    "source": "yahoo"
   },
   "SSO": {
@@ -36,7 +36,7 @@
    "high": 63.22,
    "low": 61.52,
    "close": 61.98,
-   "volume": 2319200,
+   "volume": 2338700,
    "source": "yahoo"
   },
   "UPRO": {
@@ -45,7 +45,7 @@
    "high": 125.1,
    "low": 120.03,
    "close": 121.38,
-   "volume": 2231800,
+   "volume": 2268700,
    "source": "yahoo"
   },
   "SPXL": {
@@ -54,7 +54,7 @@
    "high": 228.59,
    "low": 219.26,
    "close": 221.78,
-   "volume": 1878100,
+   "volume": 1904100,
    "source": "yahoo"
   },
   "QQQ": {
@@ -63,7 +63,7 @@
    "high": 677.92,
    "low": 665.42,
    "close": 669.63,
-   "volume": 29927100,
+   "volume": 30053700,
    "source": "yahoo"
   },
   "QQQM": {
@@ -81,7 +81,7 @@
    "high": 77.1,
    "low": 74.28,
    "close": 75.22,
-   "volume": 4650300,
+   "volume": 4753700,
    "source": "yahoo"
   },
   "TQQQ": {
@@ -90,7 +90,7 @@
    "high": 53.77,
    "low": 50.82,
    "close": 51.82,
-   "volume": 58201600,
+   "volume": 58864600,
    "source": "yahoo"
   },
   "KORU": {
@@ -99,7 +99,7 @@
    "high": 6.13,
    "low": 5.75,
    "close": 5.8,
-   "volume": 33703500,
+   "volume": 34767400,
    "source": "yahoo"
   },
   "SOXL": {
@@ -108,7 +108,7 @@
    "high": 38.17,
    "low": 34.56,
    "close": 35.42,
-   "volume": 159089800,
+   "volume": 161214900,
    "source": "yahoo"
   },
   "ANT": {
@@ -117,12 +117,12 @@
    "high": 154.88,
    "low": 147.68,
    "close": 153.37,
-   "volume": 112338100,
+   "volume": 113123600,
    "source": "yahoo"
   }
  },
  "usdkrw": {
-  "rate": 1329.38,
+  "rate": 1333.61,
   "date": "2026-12-31",
   "source": "yahoo"
  },

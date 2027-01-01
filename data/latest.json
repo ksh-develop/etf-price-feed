@@ -1,15 +1,15 @@
 {
- "generated_at": "2027-01-01T03:05:16Z",
- "as_of": "2026-12-30",
- "complete": false,
+ "generated_at": "2027-01-01T03:42:31Z",
+ "as_of": "2026-12-31",
+ "complete": true,
  "prices": {
   "SPY": {
-   "date": "2026-12-30",
-   "open": 736.42,
-   "high": 736.98,
-   "low": 726.93,
-   "close": 729.61,
-   "volume": "50433300",
+   "date": "2026-12-31",
+   "open": 728.3,
+   "high": 729.18,
+   "low": 718.71,
+   "close": 723.41,
+   "volume": 65456400,
    "source": "yahoo"
   },
   "VOO": {
@@ -122,13 +122,9 @@
   }
  },
  "usdkrw": {
-  "rate": 1333.61,
-  "date": "2026-12-31",
+  "rate": 1326.8,
+  "date": "2027-01-01",
   "source": "yahoo"
  },
- "errors": [
-  "SPY yahoo: Too Many Requests. Rate limited. Try after a while.",
-  "SPY stooq: stooq: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=",
-  "SPY stooq 보충 실패: stooq: <!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name="
- ]
+ "errors": []
 }
